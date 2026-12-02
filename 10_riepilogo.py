@@ -1,9 +1,5 @@
 #Riepilogando
 
-"""
-    Iniziamo:
-    Il programma, utilizzando l'istruzione input, chiede all'utente di inserire 2 valori interi
-"""
 
 #richiesta di un intero
 a = input("Scrivi un numero intero a piacere: ")
