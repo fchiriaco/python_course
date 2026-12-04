@@ -1,5 +1,5 @@
 studente_id;indirizzo;eta;ore_studio_settimanali;frequenza_percentuale;ore_sonno_medie;voto_precedente;attivita_extrascolastiche;supporto_didattico;numero_studenti_classe;voto_finale
-S001;Professionale;17;4.6;77.1;7.1;8.5;No;No;16;8.04
+S001;Professionale;17;4.6;77.1;7.1;8.5;No;No;16;8.03
 S002;Tecnico;18;10;76.6;6.8;7.5;No;Si;21;8.98
 S003;Professionale;18;7.1;73.9;8;6.5;Si;No;24;7.37
 S004;Tecnico;16;6.1;88.9;7;5.8;Si;Si;20;7.14
