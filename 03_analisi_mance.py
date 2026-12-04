@@ -15,7 +15,7 @@ print(tips.shape)
 
 #visualizziamo le informazioni sulle tipologie di dati e se ci sono dati mancandi
 print("\n")
-print("-"*60)
+print("-"*50)
 tips.info()
 print("-"*50)
 
