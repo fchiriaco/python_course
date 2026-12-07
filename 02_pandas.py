@@ -3,7 +3,6 @@ import numpy as np
 import pandas as pd
 
 #Le series di pandas
-import pandas as pd
 
 s = pd.Series([15, 27, 45], index=["Anna", "Mario", "Carmelo"])
 print(s)

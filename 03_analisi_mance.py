@@ -5,7 +5,6 @@ import seaborn as sns
 
 #carichiamo il dataset in un dataframe pandas
 tips = pd.read_csv("mance.csv")
-
 #stampiamo le prime 5 righe del dataframe per cogliere la struttura
 print(tips.head())
 print("-"*50)
@@ -26,6 +25,8 @@ print(tips.describe())
 print("-"*50)
 
 #contare le categorie
+
+
 print(tips["sex"].value_counts())
 print(tips["day"].value_counts())
 print(tips["smoker"].value_counts())
