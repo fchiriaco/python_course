@@ -62,7 +62,7 @@ min, max, medio = analizza_prezzi(prezzi)
 
 print(f"Più basso:   Euro {min:,}")
 print(f"Più alto: Euro {max:,}")
-print(f"Medio: Rp {medio:,.2f}")
+print(f"Medio: Euro {medio:,.2f}")
 
 #funzione lambda
 
