@@ -21,7 +21,7 @@ else:
 #lettura con iterazione delle linee
 try:
     with open("note.txt","r") as f:
-        print("Stampo le riga una per volta")
+        print("Stampo le righe una per volta")
         for riga in f:
             print(riga.strip())
 except FileNotFoundError:
