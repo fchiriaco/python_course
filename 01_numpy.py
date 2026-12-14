@@ -245,7 +245,6 @@ print(lanci_dadi)
 
 
 #esempio 5 studenti voti in 3 materie
-import numpy as np
 voti = np.array([
     [6, 7, 8],
     [5, 6, 7],
